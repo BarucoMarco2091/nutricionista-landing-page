@@ -1,0 +1,129 @@
+@import '../styles/variables.scss';
+
+@media (width >=1024px) {
+    header {
+        background: url('../assets/terapia-holistica-banner (1).jpg');
+        position: relative;
+        width: 100%;
+        height: 70dvh;
+        overflow: hidden;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        nav {
+            display: flex;
+            position: relative;
+            z-index: 2;
+            /* garante que o nav fique por cima do gradiente */
+            max-width: 1240px;
+            margin: auto;
+            justify-content: space-between;
+            padding: 1dvh;
+
+            .logo {
+                width: 12dvh;
+                height: 12dvh;
+                object-fit: contain;
+                padding: 2dvh;
+
+                img {
+                    border-radius: 50%;
+                }
+            }
+
+            .nav-list {
+                display: flex;
+                gap: 2dvh;
+                list-style: none;
+                padding: 2dvh;
+
+                .nav-link {
+                    color: $foreground;
+                    transition: color .9s;
+                }
+
+                .nav-link:hover {
+                    color: $destructive;
+                }
+            }
+
+            .nav-icons {
+
+                button {
+                    border: none;
+                    border-radius: 50%;
+                    width: 7dvh;
+                    height: 7dvh;
+                    transition: background-color .9s;
+
+                    img {
+                        width: 3dvh;
+                        height: 3dvh;
+                    }
+                }
+
+                button:hover {
+                    background-color: $ring;
+                }
+            }
+        }
+    }
+
+    header::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* ocupa toda a área */
+        background: $gradient-hero;
+        opacity: 0.7;
+        /* controla a transparência */
+        z-index: 1;
+    }
+}
+
+@media (width >=1024px) {
+
+    .hero {
+        z-index: 6;
+
+        .hero-info {
+            display: flex;
+            flex-direction: row !important;
+        }
+
+        .hero-button {
+            display: block !important;
+
+            .tratamento-btn {
+                background: $destructive;
+                color: $destructive-foreground;
+                width: 40dvh;
+                height: 8dvh;
+                border: none;
+                border-radius: 1dvh;
+                transition: transform .9s;
+                margin-right: 2dvh;
+            }
+
+            .tratamento-btn:hover {
+                transform: scale(1.1);
+            }
+
+            .consulta-button {
+                background-color: $destructive;
+                color: $destructive-foreground;
+                font-weight: 600;
+                height: 8dvh;
+                width: 30dvh;
+                border: 1px solid $ring;
+                border-radius: 1dvh;
+                transition: background-color .9s, color .9s;
+            }
+
+            .consulta-button:hover {
+                background-color: $ring;
+                color: $destructive;
+            }
+        }
+    }
+}

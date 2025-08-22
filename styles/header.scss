@@ -1,0 +1,85 @@
+@import '../styles/variables.scss';
+@import '../styles/responsivity.scss';
+
+header {
+     position: relative;
+
+    .hero {
+        position: absolute;
+        top: 25%;
+        left: 30%;
+        justify-content: center;
+        text-align: center;
+
+        h1 {
+            color: $destructive-foreground;
+
+            .health {
+                color: $destructive;
+            }
+
+            .nutrition {
+                color: $primary;
+            }
+        }
+
+        .hero-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2dvh;
+            margin-bottom: 1dvh;
+
+            .clients {
+                margin-top: 1dvh;
+
+                .number-client {
+                    color: $destructive;
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                }
+
+                .clientes {
+                    color: $destructive-foreground;
+                    font-size: 1.3rem;
+                    font-family: 'Poppins', serif;
+                }
+            }
+
+            .years {
+                margin-top: 1dvh;
+
+                .number-years {
+                    color: $destructive;
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                }
+
+                .anos {
+                    color: $destructive-foreground;
+                    font-size: 1.3rem;
+                    font-family: 'Poppins', serif;
+                }
+            }
+
+            .taxa {
+                margin-top: 1dvh;
+
+                .porcentagem {
+                    color: $destructive;
+                    font-size: 1.5rem;
+                    font-weight: 600;
+                }
+
+                .taxa-sucesso {
+                    color: $destructive-foreground;
+                    font-size: 1.3rem;
+                    font-family: 'Poppins', serif;
+                }
+            }
+        }
+
+        .hero-button {
+            display: none;
+        }
+    }
+}
