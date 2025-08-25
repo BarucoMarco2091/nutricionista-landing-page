@@ -1,12 +1,22 @@
 @charset "UTF-8";
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@media screen and (max-width: 600px) {
+  #mobile_btn {
+    display: block !important;
+  }
+}
+@media screen and (max-width: 1170px) {
+  .nav-list {
+    display: none !important;
+  }
+}
 @media (width >= 1024px) {
   header {
     background: url("../assets/terapia-holistica-banner (1).jpg");
     position: relative;
     width: 100%;
-    height: 70dvh;
+    height: 70dvh !important;
     overflow: hidden;
     background-repeat: no-repeat;
     background-position: center;
@@ -77,6 +87,14 @@
     display: flex;
     flex-direction: row !important;
   }
+  .hero .hero-info .clients .number-client, .hero .hero-info .clients .number-years, .hero .hero-info .clients .porcentagem, .hero .hero-info .years .number-client, .hero .hero-info .years .number-years, .hero .hero-info .years .porcentagem, .hero .hero-info .taxa .number-client, .hero .hero-info .taxa .number-years, .hero .hero-info .taxa .porcentagem {
+    font-size: 1.5rem !important;
+    font-weight: 600;
+  }
+  .hero .hero-info .clients .clientes, .hero .hero-info .clients .anos, .hero .hero-info .clients .taxa-sucesso, .hero .hero-info .years .clientes, .hero .hero-info .years .anos, .hero .hero-info .years .taxa-sucesso, .hero .hero-info .taxa .clientes, .hero .hero-info .taxa .anos, .hero .hero-info .taxa .taxa-sucesso {
+    font-size: 1.3rem !important;
+    font-family: "Poppins", serif;
+  }
   .hero .hero-button {
     display: block !important;
   }
@@ -106,5 +124,154 @@
   .hero .hero-button .consulta-button:hover {
     background-color: hsl(145, 60%, 35%);
     color: hsl(0, 84.2%, 60.2%);
+  }
+}
+@media (width >= 1024px) {
+  .about {
+    max-width: 1240px;
+    margin: auto;
+    padding-top: 10dvh !important;
+  }
+  .about .professional {
+    margin-bottom: 5dvh !important;
+  }
+  .about h2 {
+    margin: 3dvh;
+  }
+  .about p {
+    margin: 3dvh !important;
+  }
+  .about .sobre {
+    display: flex;
+    flex-direction: row !important;
+  }
+  .about .sobre .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .about span {
+    margin: 5dvh !important;
+  }
+  .about .grid-specialization {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+}
+@media (width >= 1024px) {
+  .services {
+    max-width: 1240px;
+    margin: auto;
+    padding: 7dvh;
+  }
+  .services h2 {
+    margin: 3dvh;
+  }
+  .services p {
+    margin: 3dvh !important;
+  }
+  .services .grid-container {
+    display: grid;
+    gap: 2dvh;
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  .services .grid-container .card-image {
+    position: relative;
+  }
+  .services .grid-container .card-image div {
+    position: absolute;
+    top: 35dvh;
+    left: 40dvh;
+  }
+  .services .grid-container .card-image .time {
+    position: absolute;
+    top: 5dvh !important;
+    left: 5dvh !important;
+  }
+}
+@media (width >= 1024px) {
+  .atendimento {
+    display: flex;
+    flex-direction: column;
+    max-width: 1240px;
+    margin: auto;
+  }
+  .atendimento h2 {
+    margin: 5dvh;
+  }
+  .atendimento .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 3dvh;
+    padding: 7dvh;
+  }
+}
+@media (width >= 1024px) {
+  .back-ground {
+    padding: 5dvh !important;
+  }
+  .back-ground .testimonials p {
+    margin: 5dvh !important;
+  }
+  .back-ground .testimonials .grid-testimonials {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 3dvh;
+  }
+}
+@media (width >= 1024px) {
+  .info {
+    margin-bottom: 5dvh !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-evenly;
+    width: 95%;
+    height: 13dvh;
+    background-color: linear-gradient(180deg, hsl(38, 25%, 98%) 0%, hsl(38, 25%, 94%) 100%);
+    padding: 2dvh !important;
+    border-radius: 4dvh !important;
+    max-width: 1240px;
+    margin: auto;
+  }
+  .info .white {
+    color: hsl(145, 60%, 35%);
+    font-size: 2rem;
+  }
+  .info .gray {
+    color: hsl(150, 15%, 15%);
+    font-size: 1.3rem;
+    font-family: "Poppins", serif !important;
+    margin-top: 2dvh;
+    margin-bottom: 2dvh !important;
+  }
+}
+@media (width >= 1024px) {
+  .location {
+    display: flex;
+    flex-direction: column;
+    max-width: 1240px;
+    margin: auto;
+  }
+}
+@media (width >= 1024px) {
+  .footer-container {
+    margin-top: 5dvh !important;
+    max-width: 1240px;
+    margin: auto;
+    padding: 5dvh;
+    display: flex;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+  }
+  .footer-container .links-rapidos {
+    margin-left: 2dvh;
+    margin-right: 2dvh;
+  }
+}
+@media (width >= 1024px) {
+  .copyright {
+    display: flex;
+    flex-direction: row !important;
+    justify-content: space-around;
+    align-items: center;
   }
 }/*# sourceMappingURL=responsivity.css.map */

@@ -2,7 +2,110 @@
 @import '../styles/responsivity.scss';
 
 header {
-     position: relative;
+    position: relative;
+    background: url('../assets/terapia-holistica-banner (1).jpg');
+    width: 100%;
+    height: 70%;
+    overflow: hidden;
+    background-size: cover !important;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    nav {
+        display: flex;
+        position: relative;
+        justify-content: space-between;
+        z-index: 2;
+        margin-top: 1dvh;
+
+        .logo {
+            width: 12dvh;
+            height: 12dvh;
+            object-fit: contain;
+            padding: 2dvh;
+
+            img {
+                border-radius: 50%;
+            }
+        }
+
+        .nav-list {
+            display: flex;
+            gap: 2dvh;
+            list-style: none;
+            padding: 2dvh;
+
+            .nav-link {
+                color: $foreground;
+                transition: color .9s;
+            }
+
+            .nav-link:hover {
+                color: $destructive;
+            }
+        }
+
+        .nav-icons {
+
+            button {
+                border: none;
+                border-radius: 50%;
+                width: 7dvh;
+                height: 7dvh;
+                transition: background-color .9s;
+
+                img {
+                    width: 3dvh;
+                    height: 3dvh;
+                }
+            }
+
+            button:hover {
+                background-color: $ring;
+            }
+        }
+
+        #mobile_btn {
+            display: none;
+            background-color: transparent;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+    }
+
+    #mobile_menu {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        position: absolute;
+        top: 5rem;
+        width: 100%;
+        padding: 1rem;
+        z-index: 33;
+
+        &.active {
+            display: flex;
+        }
+
+        #mobile_nav_list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            list-style-type: none;
+            text-align: center;
+        }
+
+        .nav_item {
+            font-size: 1rem;
+
+            a {
+                text-decoration: none;
+
+            }
+        }
+    }
 
     .hero {
         position: absolute;
@@ -10,6 +113,7 @@ header {
         left: 30%;
         justify-content: center;
         text-align: center;
+        z-index: 6;
 
         h1 {
             color: $destructive-foreground;
@@ -34,13 +138,13 @@ header {
 
                 .number-client {
                     color: $destructive;
-                    font-size: 1.5rem;
+                    font-size: 1rem;
                     font-weight: 600;
                 }
 
                 .clientes {
                     color: $destructive-foreground;
-                    font-size: 1.3rem;
+                    font-size: 1rem;
                     font-family: 'Poppins', serif;
                 }
             }
@@ -50,13 +154,13 @@ header {
 
                 .number-years {
                     color: $destructive;
-                    font-size: 1.5rem;
+                    font-size: 1rem;
                     font-weight: 600;
                 }
 
                 .anos {
                     color: $destructive-foreground;
-                    font-size: 1.3rem;
+                    font-size: 1rem;
                     font-family: 'Poppins', serif;
                 }
             }
@@ -66,13 +170,13 @@ header {
 
                 .porcentagem {
                     color: $destructive;
-                    font-size: 1.5rem;
+                    font-size: 1rem;
                     font-weight: 600;
                 }
 
                 .taxa-sucesso {
                     color: $destructive-foreground;
-                    font-size: 1.3rem;
+                    font-size: 1rem;
                     font-family: 'Poppins', serif;
                 }
             }
@@ -82,4 +186,15 @@ header {
             display: none;
         }
     }
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* ocupa toda a área */
+    background: $gradient-hero;
+    opacity: 0.7;
+    /* controla a transparência */
+    z-index: 1;
 }

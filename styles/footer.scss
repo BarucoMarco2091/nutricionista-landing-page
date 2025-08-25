@@ -1,2 +1,146 @@
 @import '../styles/variables.scss';
 @import '../styles/responsivity.scss';
+
+footer {
+    background-color: $primary;
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            padding: 1dvh;
+
+            .logo {
+                width: 12dvh;
+                height: 12dvh;
+                object-fit: contain;
+                padding: 2dvh;
+                border-radius: 50%;
+            }
+
+            p {
+                color: $muted;
+                margin: 1dvh;
+            }
+
+            .redes {
+
+                button {
+                    border: none;
+                    border-radius: 50%;
+                    width: 7dvh;
+                    height: 7dvh;
+                    transition: background-color .9s;
+
+                    img {
+                        width: 3dvh;
+                        height: 3dvh;
+                    }
+                }
+
+                button:hover {
+                    background-color: $destructive;
+                }
+            }
+        }
+
+        .links-rapidos {
+            display: flex;
+            flex-direction: column;
+
+            p {
+                color: $muted;
+                margin: 2dvh;
+                font-weight: 600;
+            }
+
+            .links {
+                display: flex;
+                flex-direction: column;
+
+                a {
+                    color: $muted;
+                    transition: color .9s;
+                    margin: 2dvh;
+                }
+
+                a:hover {
+                    color: $destructive-foreground;
+                }
+            }
+        }
+
+        .services-container {
+            display: flex;
+            flex-direction: column;
+
+            p {
+                color: $muted;
+                margin: 2dvh;
+                font-weight: 600;
+            }
+
+            .services-footer {
+                display: flex;
+                flex-direction: column;
+
+                a {
+                    color: $muted;
+                    transition: color .9s;
+                    margin: 2dvh;
+                }
+
+                a:hover {
+                    color: $destructive-foreground;
+                }
+            }
+        }
+
+        .contato-container {
+            display: flex;
+            flex-direction: column;
+
+            p {
+                color: $muted;
+                margin: 2dvh;
+                font-weight: 600;
+            }
+
+            .map, .whatsapp, .email {
+                display: flex;
+                flex-direction: row;
+
+                img {
+                    width: 5dvh;
+                    height: 5dvh;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+
+    .copyright {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-top: 1px solid $border;
+        border-bottom: 1px solid $border;
+        padding: 2dvh;
+
+        p {
+            color: $muted;
+
+            img {
+                width: 3dvh;
+                height: 3dvh;
+                object-fit: contain;
+            }
+        }
+    }
+}

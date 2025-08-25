@@ -3,4 +3,425 @@
 
 main {
     background-color: $background;
+    padding: 1dvh 1dvh;
+
+    .about {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 2dvh;
+
+        .professional {
+            margin: 0 auto;
+            max-width: fit-content;
+            color: $ring;
+            border: 1px solid $ring;
+            border-radius: 2dvh;
+            padding: 1dvh;
+            font-family: 'Poppins', serif, Arial;
+        }
+
+        h2 {
+            color: $foreground;
+            margin: 1dvh;
+
+            span {
+                color: $primary;
+            }
+        }
+
+        p {
+            color: $mutedForeground;
+            margin: 1dvh;
+        }
+
+        .sobre {
+            display: flex;
+            flex-direction: column;
+
+            .about-text {
+
+                span {
+                    color: $foreground;
+                    font-weight: 600;
+                    font-size: 1.5rem;
+                    font-family: 'Poppins', serif, Aria;
+                }
+
+                p {
+                    line-height: 2rem;
+                }
+
+                .grid {
+                    display: grid;
+                    grid-template-columns: 1fr;
+
+                    .card {
+                        display: flex;
+                        flex-direction: column;
+                        box-shadow: 0px -1px 17px -4px rgba(0, 0, 0, 0.45);
+                        margin: 2dvh;
+                        border-radius: 2dvh;
+
+                        .card-img {
+                            margin-top: 2dvh;
+
+                            img {
+                                width: 5dvh;
+                                height: 5dvh;
+                                object-fit: contain;
+                            }
+                        }
+                    }
+                }
+
+                span {
+                    margin: 1dvh;
+                }
+
+                .grid-specialization {
+                    display: grid;
+                    grid-template-columns: 1fr;
+                    align-self: center;
+                    justify-self: center;
+
+                    .card {
+                        background-color: $ring;
+                        margin: 1dvh;
+                        padding: 1dvh;
+                        max-width: fit-content;
+                        border-radius: 2dvh;
+                        color: $foreground;
+                        font-family: 'Poppins', serif, Arial;
+                    }
+                }
+            }
+        }
+    }
+
+    .bg {
+        background-color: $destructive-foreground;
+
+        .services {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            padding-top: 2dvh;
+
+            .servicos {
+                margin: 0 auto;
+                max-width: fit-content;
+                color: $ring;
+                border: 1px solid $ring;
+                border-radius: 2dvh;
+                padding: 1dvh;
+                font-family: 'Poppins', serif, Arial;
+            }
+
+            h2 {
+                color: $foreground;
+                margin: 1dvh;
+
+                span {
+                    color: $primary;
+                }
+            }
+
+            p {
+                color: $mutedForeground;
+                margin: 1dvh;
+            }
+
+            .grid-container {
+                display: grid;
+                grid-template-columns: 1fr;
+
+                .card {
+                    display: flex;
+                    flex-direction: column;
+                    box-shadow: 0px -1px 17px -4px rgba(0, 0, 0, 0.45);
+                    margin-top: 2dvh;
+                    border-radius: 2dvh;
+                    overflow: hidden;
+
+                    .card-image {
+                        margin-bottom: 3dvh;
+                        position: relative;
+
+                        img {
+                            filter: brightness(50%);
+                            transition: transform .9s;
+                        }
+
+                        img:hover {
+                            transform: scale(1.1);
+                        }
+
+                        div {
+                            background-color: $accent;
+                            max-width: fit-content;
+                            padding: 1dvh;
+                            border-radius: 2dvh;
+                            color: $muted;
+                            position: absolute;
+                            top: 30dvh;
+                            left: 30dvh;
+                            font-family: 'Poppins', serif, Arial;
+                        }
+
+                        .time {
+                            background-color: $muted;
+                            font-family: 'Poppins', serif, Arial;
+                            max-width: fit-content;
+                            padding: 1dvh;
+                            border-radius: 2dvh;
+                            color: $foreground;
+                            position: absolute;
+                            top: 5dvh !important;
+                            left: 5dvh !important;
+                        }
+                    }
+
+                    .card-body {
+
+                        span {
+                            color: $foreground;
+                            font-weight: 600;
+                            font-size: 1.2rem;
+                            font-family: 'Poppins', serif, Arial;
+                        }
+
+                        .list {
+                            margin-left: 5dvh;
+                            color: $primary;
+                        }
+
+                        .agendar-btn {
+                            background-color: $primary;
+                            color: $muted;
+                            width: 35dvh;
+                            height: 5dvh;
+                            border: none;
+                            border-radius: 2dvh;
+                            transition: filter .9s;
+                            margin-bottom: 2dvh;
+                        }
+
+                        .agendar-btn:hover {
+                            filter: opacity(80%);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .background {
+        background-color: $muted;
+
+        .atendimento {
+            display: flex;
+            flex-direction: column;
+            padding: 1dvh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            h2 {
+                color: $foreground;
+            }
+
+            p {
+                color: $mutedForeground;
+            }
+
+            .container {
+                display: grid;
+                grid-template-columns: 1fr;
+
+                .abordagem {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+
+                    .abordagem-img {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: $border;
+                        border-radius: 50%;
+                        width: 10dvh;
+                        height: 10dvh;
+
+                        img {
+                            width: 5dvh;
+                            height: 5dvh;
+                        }
+                    }
+
+                    .body {
+
+                        span {
+                            color: $foreground;
+                            font-weight: 600;
+                            font-size: 1rem;
+                            font-family: 'Poppins', serif, Aria;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .back-ground {
+        background-color: $background;
+        padding: 1dvh;
+
+        .testimonials {
+            display: flex;
+            flex-direction: column;
+            padding: 1dvh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+
+            .depoimentos {
+                margin: 0 auto;
+                max-width: fit-content;
+                color: $ring;
+                border: 1px solid $ring;
+                border-radius: 2dvh;
+                padding: 1dvh;
+                font-family: 'Poppins', serif, Arial;
+            }
+
+            h2 {
+                color: $foreground;
+                margin: 1dvh;
+
+                span {
+                    color: $primary;
+                }
+            }
+
+            p {
+                color: $mutedForeground;
+                margin: 1dvh;
+            }
+
+            .grid-testimonials {
+                display: grid;
+                grid-template-columns: 1fr;
+
+                .card {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 2dvh;
+                    box-shadow: 0px -1px 17px -4px rgba(0, 0, 0, 0.45);
+                    margin: 2dvh;
+
+                    .img-perfil {
+                        display: flex;
+                        flex-direction: row;
+                        margin-top: 2dvh;
+
+                        .card-img {
+                            display: flex;
+                            border-radius: 50%;
+                            width: 7dvh;
+                            height: 7dvh;
+
+                            img {
+                                width: 7dvh;
+                                height: 7dvh;
+                                border-radius: 50%;
+                                object-fit: cover;
+                            }
+                        }
+
+                        .img {
+                            display: flex;
+                            justify-content: flex-end;
+
+                            img {
+                                width: 7dvh;
+                                height: 7dvh;
+                                object-fit: cover;
+                            }
+                        }
+
+                        .perfil {
+
+                            span {
+                                color: $foreground;
+                                font-weight: 600;
+                                font-size: 1rem;
+                                font-family: 'Poppins', serif, Aria;
+                            }
+                        }
+                    }
+
+                    .card-body {
+
+                        .quilos {
+                            margin: 0 auto;
+                            max-width: fit-content;
+                            color: $muted;
+                            background-color: $primary;
+                            border-radius: 2dvh;
+                            padding: 1dvh;
+                            margin-bottom: 2dvh;
+                            font-family: 'Poppins', serif, Arial;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    .info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 1dvh;
+        background-color: $gradient-section;
+        border-radius: 4dvh;
+        margin-top: 1dvh;
+
+        .white {
+            color: $primary;
+        }
+
+        .gray {
+            color: $foreground;
+            font-family: 'Poppins', serif !important;
+            margin-top: 2dvh;
+        }
+    }
+
+    .location {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 2dvh;
+
+        h2 {
+            color: $foreground;
+            margin: 1dvh;
+
+            span {
+                color: $primary;
+            }
+        }
+
+        p {
+            color: $mutedForeground;
+            margin: 1dvh;
+        }
+    }
 }
